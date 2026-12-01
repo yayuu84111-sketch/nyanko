@@ -1,0 +1,29 @@
+{
+  "guild_config": {
+    "1571340864976986286": {
+      "purchase_role": null,
+      "achievement_channel": null,
+      "prices": {}
+    },
+    "1442671585889615874": {
+      "purchase_role": null,
+      "achievement_channel": null,
+      "prices": {}
+    },
+    "100": {
+      "purchase_role": null,
+      "achievement_channel": null,
+      "prices": {},
+      "auto_raid_enabled": false,
+      "spam_threshold": 5,
+      "spam_window_seconds": 5,
+      "timeout_minutes": 10,
+      "ng_words": [],
+      "ng_whitelist": [],
+      "detect_random_strings": true,
+      "delete_similar_messages": true
+    }
+  },
+  "coupons": {},
+  "prices": {}
+}
